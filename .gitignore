@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.forge_cache/
+forge.json
+.DS_Store
+# NOTE: runs/ is intentionally NOT ignored — the demo run artifacts must be committed.
+
+forge.hosted.json
+.env

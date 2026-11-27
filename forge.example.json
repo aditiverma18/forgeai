@@ -1,0 +1,16 @@
+{
+  "_comment": "Copy to forge.json. Local Ollama defaults shown. Every key can also be set with FORGE_<KEY> env vars.",
+  "backend": "ollama",
+  "base_url": "http://localhost:11434",
+  "model": "qwen2.5:7b-instruct",
+  "judge_model": "llama3.1:8b",
+  "embed_model": "nomic-embed-text",
+  "temperature": 0.2,
+  "num_ctx": 8192,
+  "budget_tokens": 2000000,
+  "budget_minutes": 180,
+  "max_iterations": 3,
+  "target_eval_cases": 26,
+  "min_eval_cases": 20,
+  "holdout_fraction": 0.3
+}

@@ -1,0 +1,37 @@
+part_no,description,equipment,maker,unit,unit_price_usd,stock_qty,warehouse,lead_time_days,supplier_code,min_order_qty,criticality
+MBW-90210-0045,Fuel injection valve complete,Main Engine 6S50MC-C,MAN Energy Solutions,pcs,1850.00,6,Rotterdam,21,SUP-NL02,1,A
+MBW-90210-0112,Fuel valve nozzle,Main Engine 6S50MC-C,MAN Energy Solutions,pcs,240.00,24,Rotterdam,14,SUP-NL02,4,A
+MBW-90611-0007,Exhaust valve spindle,Main Engine 6S50MC-C,MAN Energy Solutions,pcs,6400.00,2,Rotterdam,35,SUP-NL02,1,A
+MBW-90611-0021,Exhaust valve seat ring,Main Engine 6S50MC-C,MAN Energy Solutions,pcs,2150.00,3,Rotterdam,35,SUP-NL02,1,A
+MBW-90205-0310,Piston ring set (one cylinder),Main Engine 6S50MC-C,MAN Energy Solutions,set,3200.00,4,Rotterdam,28,SUP-NL02,1,A
+MBW-90301-0099,Cylinder liner O-ring kit,Main Engine 6S50MC-C,MAN Energy Solutions,kit,410.00,10,Rotterdam,21,SUP-NL02,2,B
+MBW-91022-0004,Starting air valve overhaul kit,Main Engine 6S50MC-C,MAN Energy Solutions,kit,980.00,5,Singapore,21,SUP-NL02,1,A
+YAN-6EY18-1101,Fuel injection pump element,Auxiliary Engine 6EY18,Yanmar,pcs,1320.00,8,Rotterdam,18,SUP-DE04,1,A
+YAN-6EY18-2203,Turbocharger cartridge,Auxiliary Engine 6EY18,Yanmar,pcs,8900.00,1,Rotterdam,42,SUP-DE04,1,A
+YAN-6EY18-3307,Cylinder head gasket,Auxiliary Engine 6EY18,Yanmar,pcs,95.00,40,Singapore,10,SUP-DE04,6,B
+YAN-6EY18-4410,Connecting rod bearing shell (pair),Auxiliary Engine 6EY18,Yanmar,pair,310.00,16,Rotterdam,14,SUP-DE04,2,A
+YAN-6EY18-5512,Lube oil filter element,Auxiliary Engine 6EY18,Yanmar,pcs,48.00,120,Mumbai,7,SUP-IN03,12,B
+AL-MOPX207-0101,Bowl disc stack,Fuel Oil Purifier MOPX 207,Alfa Laval,set,2650.00,3,Singapore,25,SUP-SG01,1,B
+AL-MOPX207-0215,Major overhaul kit,Fuel Oil Purifier MOPX 207,Alfa Laval,kit,1480.00,7,Singapore,14,SUP-SG01,1,B
+AL-MOPX207-0330,Intermediate service kit,Fuel Oil Purifier MOPX 207,Alfa Laval,kit,520.00,15,Singapore,10,SUP-SG01,2,C
+AL-MOPX207-0442,Operating water module seal kit,Fuel Oil Purifier MOPX 207,Alfa Laval,kit,185.00,22,Singapore,10,SUP-SG01,2,C
+AL-JWP-0120,Plate heat exchanger gasket set,Fresh Water Generator JWP-26,Alfa Laval,set,760.00,4,Singapore,21,SUP-SG01,1,B
+AL-JWP-0233,Ejector pump mechanical seal,Fresh Water Generator JWP-26,Alfa Laval,pcs,430.00,6,Singapore,14,SUP-SG01,1,B
+SPR-HV2-0011,First stage valve assembly,Main Air Compressor HV2/200,Sperre,pcs,690.00,9,Singapore,14,SUP-SG01,1,A
+SPR-HV2-0023,Second stage valve assembly,Main Air Compressor HV2/200,Sperre,pcs,740.00,7,Singapore,14,SUP-SG01,1,A
+SPR-HV2-0037,Piston ring set,Main Air Compressor HV2/200,Sperre,set,215.00,18,Singapore,10,SUP-SG01,2,B
+SPR-HV2-0048,Unloader valve repair kit,Main Air Compressor HV2/200,Sperre,kit,165.00,12,Singapore,10,SUP-SG01,2,C
+AAL-MS-0505,Burner nozzle,Auxiliary Boiler Mission OS,Aalborg,pcs,380.00,10,Rotterdam,21,SUP-DE04,2,A
+AAL-MS-0618,Flame scanner (photocell),Auxiliary Boiler Mission OS,Aalborg,pcs,1240.00,3,Rotterdam,28,SUP-DE04,1,A
+AAL-MS-0722,Gauge glass assembly,Auxiliary Boiler Mission OS,Aalborg,pcs,560.00,5,Rotterdam,21,SUP-DE04,1,A
+SHK-SVS-1001,Mechanical seal,Ballast Pump SVS200,Shinko,pcs,620.00,6,Mumbai,12,SUP-IN03,1,B
+SHK-SVS-1014,Impeller,Ballast Pump SVS200,Shinko,pcs,1450.00,2,Mumbai,30,SUP-IN03,1,B
+SHK-SVS-1027,Wear ring set,Ballast Pump SVS200,Shinko,set,280.00,8,Mumbai,12,SUP-IN03,1,C
+GEN-VLV-2040,Globe valve DN50 PN16 cast steel,General Engine Room,Generic,pcs,210.00,30,Mumbai,5,SUP-IN03,2,C
+GEN-VLV-2055,Butterfly valve DN150 PN10,General Engine Room,Generic,pcs,340.00,14,Mumbai,7,SUP-IN03,1,C
+GEN-FLT-3010,Duplex strainer element 100 micron,General Engine Room,Generic,pcs,62.00,80,Mumbai,5,SUP-IN03,10,C
+GEN-GSK-3120,Spiral wound gasket DN100,General Engine Room,Generic,pcs,18.50,200,Mumbai,5,SUP-IN03,20,C
+PAT-OWS-4100,Oily water separator coalescer element (pattern),Oily Water Separator,Pattern,pcs,145.00,25,Singapore,20,SUP-CN05,4,C
+PAT-HOS-4210,Hydraulic hose assembly 1/2 inch 2m (pattern),Deck Machinery,Pattern,pcs,38.00,60,Singapore,20,SUP-CN05,10,C
+PAT-LMP-4322,LED floodlight 100W deck (pattern),Deck Lighting,Pattern,pcs,96.00,40,Singapore,25,SUP-CN05,5,C
+STG-RAM-5003,Steering gear ram seal kit,Steering Gear RV-4,Rolls-Royce Marine,kit,1980.00,2,Rotterdam,45,SUP-NL02,1,A

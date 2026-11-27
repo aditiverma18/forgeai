@@ -1,0 +1,1 @@
+Build an assistant for our technical superintendents to procure ship spares: find parts in the catalogue, check stock, prices and lead times, estimate total order cost, work out expected delivery dates, pick the right approved supplier, and explain the approval limits and quotation rules. It should also give live USD-to-INR exchange rates for budgeting.

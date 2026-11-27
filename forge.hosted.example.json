@@ -1,0 +1,8 @@
+{
+  "_comment": "Example for a hosted demo using an OpenAI-compatible endpoint serving OPEN models (e.g. Groq free tier). Check the provider's current model list; put the key in FORGE_API_KEY, not in this file.",
+  "backend": "openai",
+  "base_url": "https://api.groq.com/openai/v1",
+  "model": "llama-3.1-8b-instant",
+  "judge_model": "gemma2-9b-it",
+  "embed_model": ""
+}
